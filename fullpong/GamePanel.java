@@ -118,7 +118,7 @@ public class GamePanel extends JPanel implements Runnable{
             newBall();
             System.out.println("player 2: " + score.player2);
         }
-        if(ball.x <= GAME_WIDTH-BALL_DIAMETER) {
+        if(ball.x >= GAME_WIDTH-BALL_DIAMETER) {
             score.player1++;
             newPaddles();
             newBall();

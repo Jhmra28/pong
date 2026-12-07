@@ -25,6 +25,7 @@ public class Paddle extends Rectangle{
                     setYDirection(speed);
                     move();
                 }
+                break;
             case 2:
                 if(e.getKeyCode()==KeyEvent.VK_UP) {
                     setYDirection(-speed);
@@ -48,6 +49,7 @@ public class Paddle extends Rectangle{
                 if(e.getKeyCode()==KeyEvent.VK_S) {
                     setYDirection(0);
                     move();
+                    break;
                 }
             case 2:
                 if(e.getKeyCode()==KeyEvent.VK_UP) {
@@ -72,7 +74,7 @@ public class Paddle extends Rectangle{
             g.setColor(Color.blue);
         else 
             g.setColor(Color.red);
-        g.fillRECT(x,y, width, height);
+        g.fillRect(x,y, width, height);
     }
 
 
